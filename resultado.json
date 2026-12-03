@@ -1,19 +1,19 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "02/12/2026 10:21:32",
-  "menor_preco": 4699.0,
-  "melhor_loja": "KaBuM!",
-  "melhor_url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+  "atualizado": "03/12/2026 14:42:02",
+  "menor_preco": 4016.95,
+  "melhor_loja": "Carrefour",
+  "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
   "oferta_encontrada": false,
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4699.0,
+      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+      "preco": 4499.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 39,
+      "confianca": 36,
       "origem": "JSON-LD"
     },
     {
@@ -36,9 +36,12 @@
     },
     {
       "loja": "Carrefour",
+      "titulo": "SSD Western Digital WD Black SN8100 1TB WDS100T1X0M NVMe PCIe 4.0 M.2 2280 Leitura Alta Performance Gamer PS5 R$ 4.016,95 Ã  vista no Pix 10 % OFF",
+      "preco": 4016.95,
       "url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
-      "status": "bloqueada",
-      "erro": "HTTP 403"
+      "status": "encontrado",
+      "confianca": 27,
+      "origem": "CARD"
     },
     {
       "loja": "Mercado Livre",
@@ -53,12 +56,21 @@
   ],
   "ranking": [
     {
+      "loja": "Carrefour",
+      "titulo": "SSD Western Digital WD Black SN8100 1TB WDS100T1X0M NVMe PCIe 4.0 M.2 2280 Leitura Alta Performance Gamer PS5 R$ 4.016,95 Ã  vista no Pix 10 % OFF",
+      "preco": 4016.95,
+      "url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
+      "status": "encontrado",
+      "confianca": 27,
+      "origem": "CARD"
+    },
+    {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4699.0,
+      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+      "preco": 4499.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 39,
+      "confianca": 36,
       "origem": "JSON-LD"
     }
   ]
