@@ -1,7 +1,7 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "05/12/2026 13:01:45",
+  "atualizado": "05/12/2026 21:45:50",
   "menor_preco": 4016.95,
   "melhor_loja": "Carrefour",
   "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
@@ -9,11 +9,11 @@
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4699.0,
+      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 39,
+      "confianca": 36,
       "origem": "JSON-LD"
     },
     {
@@ -67,11 +67,11 @@
     },
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4699.0,
+      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 39,
+      "confianca": 36,
       "origem": "JSON-LD"
     }
   ]
