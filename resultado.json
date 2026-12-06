@@ -1,19 +1,19 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "05/12/2026 21:45:50",
-  "menor_preco": 4016.95,
-  "melhor_loja": "Carrefour",
-  "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
-  "oferta_encontrada": false,
+  "atualizado": "06/12/2026 03:01:47",
+  "menor_preco": 2774.5,
+  "melhor_loja": "KaBuM!",
+  "melhor_url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+  "oferta_encontrada": true,
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "preco": 4599.0,
+      "titulo": "SSD M.2 Nvme Gen5 1TB 14.700mb/s Samsung 9100 Pro 1TB PC / Ps5 / Playstation 5 SSD PCie 5.0 Gen 5 - Mz-vap1t0bam",
+      "preco": 2774.5,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
+      "confianca": 47,
       "origem": "JSON-LD"
     },
     {
@@ -51,11 +51,19 @@
     {
       "loja": "Amazon",
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
-      "status": "erro",
-      "erro": "HTTP 503"
+      "status": "sem_preco"
     }
   ],
   "ranking": [
+    {
+      "loja": "KaBuM!",
+      "titulo": "SSD M.2 Nvme Gen5 1TB 14.700mb/s Samsung 9100 Pro 1TB PC / Ps5 / Playstation 5 SSD PCie 5.0 Gen 5 - Mz-vap1t0bam",
+      "preco": 2774.5,
+      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+      "status": "encontrado",
+      "confianca": 47,
+      "origem": "JSON-LD"
+    },
     {
       "loja": "Carrefour",
       "titulo": "SSD Western Digital WD Black SN8100 1TB WDS100T1X0M NVMe PCIe 4.0 M.2 2280 Leitura Alta Performance Gamer PS5 R$ 4.016,95 Ã  vista no Pix 10 % OFF",
@@ -64,15 +72,6 @@
       "status": "encontrado",
       "confianca": 27,
       "origem": "CARD"
-    },
-    {
-      "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "preco": 4599.0,
-      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
-      "status": "encontrado",
-      "confianca": 36,
-      "origem": "JSON-LD"
     }
   ]
 }
