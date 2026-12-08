@@ -1,16 +1,16 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "07/12/2026 14:49:38",
-  "menor_preco": 4016.95,
-  "melhor_loja": "Carrefour",
-  "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
-  "oferta_encontrada": false,
+  "atualizado": "08/12/2026 04:51:23",
+  "menor_preco": 2076.9,
+  "melhor_loja": "KaBuM!",
+  "melhor_url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+  "oferta_encontrada": true,
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "preco": 4599.0,
+      "titulo": "SSD Externo Portátil Sandisk Extreme 1TB Usb Playstation 5 - Sdssde62p-1t00-g25",
+      "preco": 2076.9,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
       "confianca": 36,
@@ -50,12 +50,24 @@
     },
     {
       "loja": "Amazon",
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (38) PlayStation 5 Preço, página do produto R$ 5.048,90 R$ 5.048 , 90 R$ 20,00 off na primeira compra no app Entrega: ter., 22 de dez. Chega antes do Natal Adicionar ao carrinho",
+      "preco": 5048.9,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
-      "status": "erro",
-      "erro": "HTTP 503"
+      "status": "encontrado",
+      "confianca": 19,
+      "origem": "CARD"
     }
   ],
   "ranking": [
+    {
+      "loja": "KaBuM!",
+      "titulo": "SSD Externo Portátil Sandisk Extreme 1TB Usb Playstation 5 - Sdssde62p-1t00-g25",
+      "preco": 2076.9,
+      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+      "status": "encontrado",
+      "confianca": 36,
+      "origem": "JSON-LD"
+    },
     {
       "loja": "Carrefour",
       "titulo": "SSD Western Digital WD Black SN8100 1TB WDS100T1X0M NVMe PCIe 4.0 M.2 2280 Leitura Alta Performance Gamer PS5 R$ 4.016,95 Ã  vista no Pix 10 % OFF",
@@ -66,13 +78,13 @@
       "origem": "CARD"
     },
     {
-      "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital",
-      "preco": 4599.0,
-      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+      "loja": "Amazon",
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (38) PlayStation 5 Preço, página do produto R$ 5.048,90 R$ 5.048 , 90 R$ 20,00 off na primeira compra no app Entrega: ter., 22 de dez. Chega antes do Natal Adicionar ao carrinho",
+      "preco": 5048.9,
+      "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
-      "origem": "JSON-LD"
+      "confianca": 19,
+      "origem": "CARD"
     }
   ]
 }
