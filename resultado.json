@@ -1,7 +1,7 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "14/12/2026 06:09:31",
+  "atualizado": "15/12/2026 04:39:17",
   "menor_preco": 4016.95,
   "melhor_loja": "Carrefour",
   "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
@@ -50,12 +50,9 @@
     },
     {
       "loja": "Amazon",
-      "titulo": "PlayStation®5 Slim Edição Digital 18 jan. 2024 4,7 4,7 de 5 estrelas (1,1 mil) PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 4.988,88 (6 ofertas de produtos novos e usados)",
-      "preco": 4988.88,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
-      "status": "encontrado",
-      "confianca": 19,
-      "origem": "CARD"
+      "status": "erro",
+      "erro": "HTTP 503"
     }
   ],
   "ranking": [
@@ -76,15 +73,6 @@
       "status": "encontrado",
       "confianca": 39,
       "origem": "JSON-LD"
-    },
-    {
-      "loja": "Amazon",
-      "titulo": "PlayStation®5 Slim Edição Digital 18 jan. 2024 4,7 4,7 de 5 estrelas (1,1 mil) PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 4.988,88 (6 ofertas de produtos novos e usados)",
-      "preco": 4988.88,
-      "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
-      "status": "encontrado",
-      "confianca": 19,
-      "origem": "CARD"
     }
   ]
 }
