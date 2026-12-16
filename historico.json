@@ -1,13 +1,5 @@
 [
   {
-    "data": "08/09/2026 14:15:11",
-    "timestamp": "2026-09-08T14:15:11.780823",
-    "produto": "PS5 Slim Digital 1TB",
-    "preco": 5999.0,
-    "loja": "KaBuM!",
-    "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB"
-  },
-  {
     "data": "08/09/2026 16:14:47",
     "timestamp": "2026-09-08T16:14:47.771626",
     "produto": "PS5 Slim Digital 1TB",
@@ -3994,6 +3986,14 @@
   {
     "data": "16/12/2026 02:00:01",
     "timestamp": "2026-12-16T02:00:01.113255",
+    "produto": "PS5 Slim Digital 1TB",
+    "preco": 4016.95,
+    "loja": "Carrefour",
+    "url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB"
+  },
+  {
+    "data": "16/12/2026 13:24:15",
+    "timestamp": "2026-12-16T13:24:15.377816",
     "produto": "PS5 Slim Digital 1TB",
     "preco": 4016.95,
     "loja": "Carrefour",
