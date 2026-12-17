@@ -1,13 +1,5 @@
 [
   {
-    "data": "08/09/2026 22:13:10",
-    "timestamp": "2026-09-08T22:13:10.486313",
-    "produto": "PS5 Slim Digital 1TB",
-    "preco": 2051.14,
-    "loja": "Amazon",
-    "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB"
-  },
-  {
     "data": "09/09/2026 00:21:21",
     "timestamp": "2026-09-09T00:21:21.908536",
     "produto": "PS5 Slim Digital 1TB",
@@ -3994,6 +3986,14 @@
   {
     "data": "17/12/2026 12:35:28",
     "timestamp": "2026-12-17T12:35:28.354300",
+    "produto": "PS5 Slim Digital 1TB",
+    "preco": 4016.95,
+    "loja": "Carrefour",
+    "url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB"
+  },
+  {
+    "data": "17/12/2026 18:51:37",
+    "timestamp": "2026-12-17T18:51:37.264588",
     "produto": "PS5 Slim Digital 1TB",
     "preco": 4016.95,
     "loja": "Carrefour",
