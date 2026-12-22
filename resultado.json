@@ -1,7 +1,7 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "22/12/2026 05:55:02",
+  "atualizado": "22/12/2026 13:40:01",
   "menor_preco": 4016.95,
   "melhor_loja": "Carrefour",
   "melhor_url": "https://www.carrefour.com.br/busca/PS5%20Slim%20Digital%201TB",
@@ -9,11 +9,11 @@
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4599.0,
+      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
+      "preco": 5099.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 39,
+      "confianca": 36,
       "origem": "JSON-LD"
     },
     {
@@ -69,15 +69,6 @@
       "origem": "CARD"
     },
     {
-      "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
-      "preco": 4599.0,
-      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
-      "status": "encontrado",
-      "confianca": 39,
-      "origem": "JSON-LD"
-    },
-    {
       "loja": "Amazon",
       "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (57) PlayStation 5 Preço, página do produto R$ 4.829,80 R$ 4.829 , 80 Lista: R$ 5.049,80 Lista: R$ 5.049,80 R$5.049,80 Entrega: qua., 17 de fev. Adicionar ao carrinho",
       "preco": 4829.8,
@@ -85,6 +76,15 @@
       "status": "encontrado",
       "confianca": 19,
       "origem": "CARD"
+    },
+    {
+      "loja": "KaBuM!",
+      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
+      "preco": 5099.0,
+      "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
+      "status": "encontrado",
+      "confianca": 36,
+      "origem": "JSON-LD"
     }
   ]
 }
