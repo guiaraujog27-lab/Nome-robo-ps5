@@ -1,19 +1,19 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "25/12/2026 05:41:50",
-  "menor_preco": 5099.0,
+  "atualizado": "25/12/2026 13:16:34",
+  "menor_preco": 4599.0,
   "melhor_loja": "KaBuM!",
   "melhor_url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
   "oferta_encontrada": false,
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
-      "preco": 5099.0,
+      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
+      "confianca": 39,
       "origem": "JSON-LD"
     },
     {
@@ -47,8 +47,8 @@
     },
     {
       "loja": "Amazon",
-      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (61) PlayStation 5 Preço, página do produto R$ 5.148,90 R$ 5.148 , 90 Entrega: ter., 12 de jan. Adicionar ao carrinho",
-      "preco": 5148.9,
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (62) PlayStation 5 Preço, página do produto R$ 5.048,90 R$ 5.048 , 90 Entrega: qua., 17 de fev. Adicionar ao carrinho",
+      "preco": 5048.9,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
       "confianca": 19,
@@ -58,17 +58,17 @@
   "ranking": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
-      "preco": 5099.0,
+      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
+      "confianca": 39,
       "origem": "JSON-LD"
     },
     {
       "loja": "Amazon",
-      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (61) PlayStation 5 Preço, página do produto R$ 5.148,90 R$ 5.148 , 90 Entrega: ter., 12 de jan. Adicionar ao carrinho",
-      "preco": 5148.9,
+      "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7 19 nov. 2026 4,8 4,8 de 5 estrelas (62) PlayStation 5 Preço, página do produto R$ 5.048,90 R$ 5.048 , 90 Entrega: qua., 17 de fev. Adicionar ao carrinho",
+      "preco": 5048.9,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
       "confianca": 19,
