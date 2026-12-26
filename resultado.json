@@ -1,19 +1,19 @@
 {
   "produto": "PS5 Slim Digital 1TB",
   "preco_maximo": 3500.0,
-  "atualizado": "26/12/2026 05:00:07",
-  "menor_preco": 5099.0,
+  "atualizado": "26/12/2026 12:37:35",
+  "menor_preco": 4599.0,
   "melhor_loja": "KaBuM!",
   "melhor_url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
   "oferta_encontrada": false,
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
-      "preco": 5099.0,
+      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
+      "confianca": 39,
       "origem": "JSON-LD"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "loja": "Amazon",
-      "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony 20 fev. 2024 4,9 4,9 de 5 estrelas (221) Mais de 500 compras no mês passado PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 5.099,00 (6 ofertas de novos)",
+      "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony 20 fev. 2024 4,9 4,9 de 5 estrelas (222) Mais de 500 compras no mês passado PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 5.099,00 (6 ofertas de novos)",
       "preco": 5099.0,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
@@ -58,16 +58,16 @@
   "ranking": [
     {
       "loja": "KaBuM!",
-      "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
-      "preco": 5099.0,
+      "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B",
+      "preco": 4599.0,
       "url": "https://www.kabum.com.br/busca/PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
-      "confianca": 36,
+      "confianca": 39,
       "origem": "JSON-LD"
     },
     {
       "loja": "Amazon",
-      "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony 20 fev. 2024 4,9 4,9 de 5 estrelas (221) Mais de 500 compras no mês passado PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 5.099,00 (6 ofertas de novos)",
+      "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony 20 fev. 2024 4,9 4,9 de 5 estrelas (222) Mais de 500 compras no mês passado PlayStation 5 Ver opções Nenhuma opção de compra em destaque R$ 5.099,00 (6 ofertas de novos)",
       "preco": 5099.0,
       "url": "https://www.amazon.com.br/s?k=PS5%20Slim%20Digital%201TB",
       "status": "encontrado",
